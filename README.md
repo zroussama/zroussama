@@ -41,10 +41,14 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
 
 ### 🚀 Featured Projects
+
+- [FootX](https://github.com/zroussama/FootX) – Live football intelligence dashboard with match stats, tactical lineups, predictions, server-side caching, and quota protection across 12 competitions.
+- [PDFX](https://github.com/zroussama/PDFX) – Deterministic, client-side PDF and document workspace ("PDFs. Without Limits.") for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads or AI overhead.
+- [Ubank](https://github.com/zroussama/ubank) – Modern banking and financial workspace focused on clean UX, account workflows, and structured transaction tooling.
 - [Smart City Dashboard](https://github.com/zroussama/smart-city) – Real-time analytics for urban planning.
 - [CRM Automation Tool](https://github.com/zroussama/crm-automation) – Streamlined client portfolio management.
 - [Climate Impact Model](https://github.com/zroussama/climate-model) – Data science project predicting agricultural outcomes.
- 
+- 
  ### 🌱 &nbsp;I’m currently learning
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker&logoColor=563D7C)&nbsp;
 ![electron](https://img.shields.io/badge/-electron-05122A?style=flat&logo=electron&logoColor=563D7C)&nbsp;
@@ -62,22 +66,5 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 <a href="https://www.facebook.com/zr.oussama"><img src="https://img.shields.io/badge/-@zr.oussama-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
 </p>
 
-<br/><br/>
-<p align="center">Visitors Count<br/><br/><img src="https://profile-counter.glitch.me/zroussama/count.svg" /></p>
-
-<p align="center">
-  <a href="https://github.com/zroussama">
-    <img src="https://github-readme-stats.vercel.app/api?username=zroussama&count_private=true&hide_border=true&show_icons=true" alt="Oussama's github stats">
-  </a>
-</p>
-
-<p align="center">
 
 
-  <a href="https://github.com/zroussama">
-<p align="center">
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=zroussama&margin-w=15" /></p>
-  </a>
-</p>
- 
