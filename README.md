@@ -48,7 +48,10 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 - [Smart City Dashboard](https://github.com/zroussama/smart-city) – Real-time analytics for urban planning.
 - [CRM Automation Tool](https://github.com/zroussama/crm-automation) – Streamlined client portfolio management.
 - [Climate Impact Model](https://github.com/zroussama/climate-model) – Data science project predicting agricultural outcomes.
-- 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" />
+<img width="1344" height="756" alt="Gemini_Generated_Image_h88i2xh88i2xh88i" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" />
+
  ### 🌱 &nbsp;I’m currently learning
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker&logoColor=563D7C)&nbsp;
 ![electron](https://img.shields.io/badge/-electron-05122A?style=flat&logo=electron&logoColor=563D7C)&nbsp;
