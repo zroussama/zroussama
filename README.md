@@ -50,13 +50,13 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
   - **Architecture:** Direct broadcaster audio offload (~90%+), SSRF-hardened relay fallback, 5-layer caching, JSON-LD/SEO metadata
 
   </details>
-- WorldWave – Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.
 - [FootX](https://github.com/zroussama/FootX) – Live football intelligence dashboard with match stats, tactical lineups, predictions, server-side caching, and quota protection across 12 competitions.
 - [PDFX](https://github.com/zroussama/PDFX) – Deterministic, client-side PDF and document workspace ("PDFs. Without Limits.") for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads or AI overhead.
 - [Ubank](https://github.com/zroussama/ubank) – Modern banking and financial workspace focused on clean UX, account workflows, and structured transaction tooling.
 - [Smart City Dashboard](https://github.com/zroussama/smart-city) – Real-time analytics for urban planning.
 - [CRM Automation Tool](https://github.com/zroussama/crm-automation) – Streamlined client portfolio management.
 - [Climate Impact Model](https://github.com/zroussama/climate-model) – Data science project predicting agricultural outcomes.
+<img  width="1344" height="756" alt="imag" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" />
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" />
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" />
 <img width="1344" height="756" alt="Gemini_Generated_Image_h88i2xh88i2xh88i" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" />
