@@ -42,6 +42,15 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 
 ### 🚀 Featured Projects
 
+- [WorldWave](https://github.com/zroussama/Worldwave-) – Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.
+  <details>
+  <summary>Highlights & Stack</summary>
+
+  - **Stack:** React 19, TypeScript, Three.js, D3.js, Tailwind CSS v4, Node.js/Express, Capacitor 7
+  - **Architecture:** Direct broadcaster audio offload (~90%+), SSRF-hardened relay fallback, 5-layer caching, JSON-LD/SEO metadata
+
+  </details>
+- WorldWave – Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.
 - [FootX](https://github.com/zroussama/FootX) – Live football intelligence dashboard with match stats, tactical lineups, predictions, server-side caching, and quota protection across 12 competitions.
 - [PDFX](https://github.com/zroussama/PDFX) – Deterministic, client-side PDF and document workspace ("PDFs. Without Limits.") for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads or AI overhead.
 - [Ubank](https://github.com/zroussama/ubank) – Modern banking and financial workspace focused on clean UX, account workflows, and structured transaction tooling.
