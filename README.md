@@ -148,7 +148,12 @@ An interactive global radio experience featuring **3D Earth visualization**, **H
 
 Real-time football analytics dashboard featuring **match stats**, **tactical lineups**, **predictions**, and **quota protection** across 12 competitions.
 
-`React` `TypeScript` `Caching` `API Integration` `Analytics`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Caching](https://img.shields.io/badge/Caching-16A34A?style=flat-square)
+![API Integration](https://img.shields.io/badge/API_Integration-0F172A?style=flat-square)
+![Analytics](https://img.shields.io/badge/Analytics-2563EB?style=flat-square)
 
 <br/>
 
@@ -166,6 +171,16 @@ Real-time football analytics dashboard featuring **match stats**, **tactical lin
   <img width="80%" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" alt="FootX Preview" />
 </a>
 
+<details>
+<summary>Highlights & Architecture</summary>
+
+- **12-competition coverage** (`football-data.org` v4) covering fixtures, standings, top scorers, squads, and H2H records
+- **On-demand match intelligence** (`API-Football` v3) lazy-loaded per modal tab for stats/events, lineups, and predictions
+- **Quota-resilient backend proxy** with server-side TTL caching, in-flight request coalescing, and daily rate-limit tracking
+- **Zero client-side secret exposure** with strict allowlist validation and URL/asset sanitization
+
+</details>
+
 </div>
 
 ---
@@ -176,11 +191,16 @@ Real-time football analytics dashboard featuring **match stats**, **tactical lin
 
 Deterministic PDF and document workspace (*"PDFs. Without Limits."*) for **merging**, **splitting**, **image-to-PDF**, and **bundling** with zero server uploads.
 
-`TypeScript` `PDF Processing` `Client-Side` `Privacy-First`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
+![PDF Processing](https://img.shields.io/badge/PDF_Processing-DC2626?style=flat-square&logo=adobeacrobatreader&logoColor=white)
+![Client-Side](https://img.shields.io/badge/Client--Side-16A34A?style=flat-square&logo=googlechrome&logoColor=white)
+![Privacy-First](https://img.shields.io/badge/Privacy--First-0F172A?style=flat-square&logo=shield&logoColor=white)
 
 <br/>
 
-<a href="https://1pdfx.netlify.app">
+<a href="https://1pdfx.netlify.app/">
   <img src="https://img.shields.io/badge/🚀_Launch_PDFX-DC2626?style=for-the-badge" alt="Live Demo" />
 </a>
 &nbsp;&nbsp;
@@ -190,7 +210,7 @@ Deterministic PDF and document workspace (*"PDFs. Without Limits."*) for **mergi
 
 <br/><br/>
 
-<a href="https://1pdfx.netlify.app">
+<a href="https://1pdfx.netlify.app/">
   <img width="80%" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" alt="PDFX Preview" />
 </a>
 
@@ -198,13 +218,15 @@ Deterministic PDF and document workspace (*"PDFs. Without Limits."*) for **mergi
 
 ---
 
-<div align="center">
-
 ### 🏦 UBank — Hybrid Core Banking Platform
 
 Modular banking architecture combining **legacy COBOL components** with a **Spring Boot microservice layer**, REST/SOAP APIs, and structured transaction tooling.
 
-`Java 21` `Spring Boot 3` `REST & SOAP` `PostgreSQL` `COBOL`
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot 3](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST & SOAP](https://img.shields.io/badge/REST_%26_SOAP-0284C7?style=flat-square&logo=swagger&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![COBOL](https://img.shields.io/badge/COBOL-005CA5?style=flat-square&logo=gnubash&logoColor=white)
 
 <br/>
 
