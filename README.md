@@ -100,7 +100,7 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 </h1>
 
 <h3 align="center">
-  Software Engineer | AI & Data Engineering | Full-Stack Developer
+  Software Engineer | AI & Data Enthusiast  🚀
 </h3>
 
 <p align="center">
@@ -214,7 +214,7 @@ An interactive global radio experience featuring
 [Live Demo](https://wwafm.netlify.app) |
 [Source Code](https://github.com/zroussama/Worldwave-)
 
-<img width="100%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072"/>
+<img width="75%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072"/>
 
 ---
 
@@ -228,7 +228,7 @@ predictions, tactical lineups and live data visualization.
 [Live Demo](https://f00tx.netlify.app) |
 [Source Code](https://github.com/zroussama/FootX)
 
-<img width="100%" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642"/>
+<img width="75%" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642"/>
 
 ---
 
@@ -242,7 +242,7 @@ with client-side PDF manipulation.
 [Live Demo](https://1pdfx.netlify.app) |
 [Source Code](https://github.com/zroussama/PDFX)
 
-<img width="100%" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821"/>
+<img width="75%" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821"/>
 
 ---
 
