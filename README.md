@@ -20,8 +20,9 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
 ![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=FFA518)&nbsp;
 ![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![QT](https://img.shields.io/badge/-QT-05122A?style=flat&logo=qt)&nbsp;
+![Laravel](https://img.shields.io/badge/-Spark-05122A?style=flat&logo=laravel)&nbsp;
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker&logoColor=563D7C)&nbsp;
 ![Symfony](https://img.shields.io/badge/-Symfony-05122A?style=flat&logo=symfony)&nbsp;
 ![MYSQL](https://img.shields.io/badge/-MYSQL-05122A?style=flat&logo=mysql)&nbsp;
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
@@ -76,12 +77,12 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
   <img width="1344" height="756" alt="Ubank preview" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" />
 
  ### 🌱 &nbsp;I’m currently learning
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker&logoColor=563D7C)&nbsp;
+
 ![electron](https://img.shields.io/badge/-electron-05122A?style=flat&logo=electron&logoColor=563D7C)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+
 ![Scala](https://img.shields.io/badge/-Scala-05122A?style=flat&logo=scala)&nbsp;
 ![Spark](https://img.shields.io/badge/-Spark-05122A?style=flat&logo=spark)&nbsp;
-![Laravel](https://img.shields.io/badge/-Spark-05122A?style=flat&logo=laravel)&nbsp;
+
 
  ### 🤝🏻 &nbsp;Connect with Me
 
