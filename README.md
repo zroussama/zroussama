@@ -42,8 +42,9 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 
 ### 🚀 Featured Projects
 
-- **WorldWave** — Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.  
+- **WorldWave** — Global live radio platform featuring interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.  
   [🔗 GitHub Repo](https://github.com/zroussama/Worldwave-) · [🌐 Live Preview](https://wwafm.netlify.app)
+
   <details>
   <summary>Highlights & Stack</summary>
 
@@ -51,29 +52,28 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
   - **Architecture:** Direct broadcaster audio offload (~90%+), SSRF-hardened relay fallback, 5-layer caching, JSON-LD/SEO metadata
   </details>
 
-<img  width="1344" height="756" alt="imag" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" />
+  <img width="1344" height="756" alt="WorldWave preview" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" />
 
-- **Dr. Saber Gabsi — Oral Surgery & Implantology** — Modern clinical website for an oral and maxillofacial surgeon in Tunisia, designed for precision, clarity, and patient trust (multilingual FR/EN/AR, booking flow, FAQ, and Google Reviews).  
+- **Dr. Saber Gabsi — Oral Surgery & Implantology** — Multilingual (FR/EN/AR) clinical web platform for an oral and maxillofacial surgeon in Tunisia, built for appointment flows, FAQs, and verified patient reviews.  
   [🌐 Live Preview](https://drsaber.net)
 
-  
-
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" />
-
-- **OhZed-XP (Interactive Portfolio)** — Nostalgic Windows XP desktop emulator portfolio built with React, featuring functional apps and a retro desktop experience.  
+- **OhZed-XP** — Interactive Windows XP desktop emulator and personal portfolio built with React, combining retro UI nostalgia with functional desktop apps.  
   [🌐 Live Preview](https://ohzed.netlify.app/)
 
-- **FootX** — Live football intelligence dashboard with match stats, tactical lineups, predictions, server-side caching, and quota protection across 12 competitions.  
+- **FootX** — Live football intelligence dashboard delivering match stats, tactical lineups, predictions, server-side caching, and API quota protection across 12 competitions.  
   [🔗 GitHub Repo](https://github.com/zroussama/FootX) · [🌐 Live Preview](https://f00tx.netlify.app)
 
-<img width="1344" height="756" alt="Gemini_Generated_Image_h88i2xh88i2xh88i" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" /> 
+  <img width="1344" height="756" alt="FootX preview" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" />
 
-- **PDFX** — Deterministic, client-side PDF and document workspace ("PDFs. Without Limits.") for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads or AI overhead.  
+- **PDFX** — Client-side PDF and document workspace (*"PDFs. Without Limits."*) for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads.  
   [🔗 GitHub Repo](https://github.com/zroussama/PDFX) · [🌐 Live Preview](https://1pdfx.netlify.app)
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" />
+
+  <img width="1344" height="756" alt="PDFX preview" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" />
 
 - **Ubank** — Modern banking and financial workspace focused on clean UX, account workflows, and structured transaction tooling.  
   [🔗 GitHub Repo](https://github.com/zroussama/ubank)
+
+  <img width="1344" height="756" alt="Ubank preview" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" />
 
  ### 🌱 &nbsp;I’m currently learning
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=Docker&logoColor=563D7C)&nbsp;
