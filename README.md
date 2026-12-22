@@ -320,7 +320,29 @@ Modular banking architecture combining **legacy COBOL components** with a **Spri
 ---
 
 <div align="center">
+### 🦷 Dr. Saber Gabsi — Oral Surgery & Implantology
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-drsaber.net-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://drsaber.net/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![i18n](https://img.shields.io/badge/i18n-FR_%7C_EN_%7C_AR-059669?style=for-the-badge)](#)
+
+A multilingual (**FR / EN / AR**) clinical web platform for an oral and maxillofacial surgeon in Tunisia, designed around clear patient journeys, appointment booking flows, FAQs, and patient reviews.
+
+<p align="center">
+  <a href="https://drsaber.net/" target="_blank">
+    <img src="./assets/drsaber-preview.png" alt="Dr. Saber Gabsi — Oral Surgery & Implantology Preview" width="100%" />
+  </a>
+</p>
+
+#### Key Highlights
+- **Multilingual UX (i18n):** Full support for French, English, and Arabic (including RTL layout compatibility) to serve local and international patients.
+- **Patient-First Conversion Flows:** Prominent appointment booking CTA (`Prendre rendez-vous`), direct call action, clear clinic hours, and conventioned status badge.
+- **Structured Clinical Content:** Dedicated sections for services, surgeon profile, location, FAQs, and patient reviews.
+- **Modern Healthcare Aesthetic:** Clean, high-trust UI tailored for oral surgery and implantology.
+
+**Tech Stack:** Next.js · TypeScript · i18n · Healthcare UX  
+**Live:** [https://drsaber.net/](https://drsaber.net/)
 ### 🏥 Dr. Saber Gabsi — Oral Surgery & Implantology
 
 Multilingual (**FR / EN / AR**) clinical web platform for an oral and maxillofacial surgeon in Tunisia, built for **appointment flows**, **FAQs**, and **patient reviews**.
