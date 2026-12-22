@@ -96,7 +96,7 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 </p>
 
 <h1 align="center">
-  Hi, I'm Oussama Zribi 👋
+<h1 align="center">Hey there <img alt="wave" src="https://raw.githubusercontent.com/Elchedli/Elchedli/main/Hi.gif" width="35"> ! I am Oussama.</h1>
 </h1>
 
 <h3 align="center">
