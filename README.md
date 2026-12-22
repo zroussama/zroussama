@@ -4,7 +4,7 @@ Welcome to my GitHub residence! 👋
 Here I love to occasionally post all the projects that I had a blast working on, or simply try a hand at new, mind-polishing stuff.
 <br/><br/>
 ### 👨🏻‍💻 &nbsp;About Me
-<h3 align="center">Software Engineer | Full-Stack Developer | Data Enthusiast 🚀</h3>
+<h3 align="center">Software Engineer | Data Enthusiast 🚀</h3>
 My name is Oussama ! I'm a passionate learner who's always willing to learn and work across technologies and domains💡. <br/>
 I love to explore new technologies and leverage them to solve real-life problems✨. <br/>
 Apart from that I also love to build something from what i've learnt👨🏻‍. <br/>
