@@ -149,6 +149,10 @@ An interactive global radio experience featuring **3D Earth visualization**, **H
 Real-time football analytics dashboard featuring **match stats**, **tactical lineups**, **predictions**, and **quota protection** across 12 competitions.
 
 `React` `TypeScript` `Caching` `API Integration` `Analytics`
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![i18n](https://img.shields.io/badge/i18n-Multilingual_(FR/EN/AR)-0EA5E9?style=for-the-badge&logo=googletranslate&logoColor=white)
+![Healthcare UX](https://img.shields.io/badge/Healthcare_UX-10B981?style=for-the-badge&logo=heart&logoColor=white)
 
 <br/>
 
