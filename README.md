@@ -217,7 +217,7 @@ Deterministic PDF and document workspace (*"PDFs. Without Limits."*) for **mergi
 </div>
 
 ---
-
+<div align="center">
 ### 🏦 UBank — Hybrid Core Banking Platform
 
 Modular banking architecture combining **legacy COBOL components** with a **Spring Boot microservice layer**, REST/SOAP APIs, and structured transaction tooling.
