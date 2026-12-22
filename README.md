@@ -201,7 +201,157 @@ and agentic AI to solve real-world problems.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
+## 🚀 Featured Projects
 
+<div align="center">
+
+### 🌍 WorldWave — Global Radio Platform
+
+An interactive global radio experience featuring **3D Earth visualization**, **HLS streaming**, **5-layer caching**, and a **Capacitor Android app**.
+
+`React 19` `TypeScript` `Three.js` `D3.js` `Tailwind CSS v4` `Node.js` `Capacitor 7`
+
+<br/>
+
+<a href="https://wwafm.netlify.app">
+  <img src="https://img.shields.io/badge/🚀_Launch_WorldWave-2563EB?style=for-the-badge" alt="Live Demo" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/zroussama/Worldwave-">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+</a>
+
+<br/><br/>
+
+<a href="https://wwafm.netlify.app">
+  <img width="80%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" alt="WorldWave Preview" />
+</a>
+
+<details>
+<summary>Highlights & Architecture</summary>
+
+- **Direct broadcaster audio offload (~90%+)** with SSRF-hardened relay fallback
+- **5-layer caching** + JSON-LD / SEO metadata live preview
+
+</details>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚽ FootX — Live Football Intelligence
+
+Real-time football analytics dashboard featuring **match stats**, **tactical lineups**, **predictions**, and **quota protection** across 12 competitions.
+
+`React` `TypeScript` `Caching` `API Integration` `Analytics`
+
+<br/>
+
+<a href="https://f00tx.netlify.app">
+  <img src="https://img.shields.io/badge/🚀_Launch_FootX-16A34A?style=for-the-badge" alt="Live Demo" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/zroussama/FootX">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+</a>
+
+<br/><br/>
+
+<a href="https://f00tx.netlify.app">
+  <img width="80%" src="https://github.com/user-attachments/assets/a6b7e1ae-3c48-4096-b9b0-23761b86c642" alt="FootX Preview" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 📄 PDFX — Client-Side Document Workspace
+
+Deterministic PDF and document workspace (*"PDFs. Without Limits."*) for **merging**, **splitting**, **image-to-PDF**, and **bundling** with zero server uploads.
+
+`TypeScript` `PDF Processing` `Client-Side` `Privacy-First`
+
+<br/>
+
+<a href="https://1pdfx.netlify.app">
+  <img src="https://img.shields.io/badge/🚀_Launch_PDFX-DC2626?style=for-the-badge" alt="Live Demo" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/zroussama/PDFX">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+</a>
+
+<br/><br/>
+
+<a href="https://1pdfx.netlify.app">
+  <img width="80%" src="https://github.com/user-attachments/assets/e5246055-032d-4d81-aeb5-597fbe358821" alt="PDFX Preview" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🏦 UBank — Hybrid Core Banking Platform
+
+Modular banking architecture combining **legacy COBOL components** with a **Spring Boot microservice layer**, REST/SOAP APIs, and structured transaction tooling.
+
+`Java 21` `Spring Boot 3` `REST & SOAP` `PostgreSQL` `COBOL`
+
+<br/>
+
+<a href="https://github.com/zroussama/ubank">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/zroussama/ubank">
+  <img width="80%" src="https://github.com/user-attachments/assets/7bcc871f-7f84-4a6a-9b80-d6c8121a4db9" alt="UBank Preview" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🏥 Dr. Saber Gabsi — Oral Surgery & Implantology
+
+Multilingual (**FR / EN / AR**) clinical web platform for an oral and maxillofacial surgeon in Tunisia, built for **appointment flows**, **FAQs**, and **patient reviews**.
+
+`Next.js` `TypeScript` `i18n` `Healthcare UX`
+
+<br/>
+
+<a href="https://drsaber.net">
+  <img src="https://img.shields.io/badge/🌐_Visit_Platform-0EA5E9?style=for-the-badge" alt="Live Demo" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🖥️ OhZed-XP — Interactive Portfolio
+
+Nostalgic **Windows XP desktop emulator** and personal portfolio built with React, combining retro UI craft with functional desktop apps.
+
+`React` `TypeScript` `UI Engineering` `Creative Dev`
+
+<br/>
+
+<a href="https://ohzed.netlify.app/">
+  <img src="https://img.shields.io/badge/🖥️_Open_Desktop-7C3AED?style=for-the-badge" alt="Live Experience" />
+</a>
+
+</div>
 ## 🚀 Featured Projects
 
 ### 🌍 WorldWave — Global Radio Platform
