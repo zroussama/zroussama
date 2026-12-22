@@ -235,9 +235,9 @@ Multilingual (**FR / EN / AR**) clinical web platform for an oral and maxillofac
 <a href="https://drsaber.net">
   <img src="https://img.shields.io/badge/🌐_Visit_Platform-0EA5E9?style=for-the-badge" alt="Live Demo" />
 </a>
-<img width="80%" src="https://github.com/user-attachments/assets/3e070c71-4e43-4d50-9a83-de92301ef3a3" />
-</div>
 
+</div>
+<img width="80%" src="https://github.com/user-attachments/assets/3e070c71-4e43-4d50-9a83-de92301ef3a3" />
 ---
 
 <div align="center">
