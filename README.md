@@ -224,7 +224,31 @@ An interactive global radio experience featuring **3D Earth visualization** and 
     <img width="80%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" alt="WorldWave Preview" />
   </a>
 </div>
----
+<div align="center">
+
+### 🌍 WorldWave — Global Radio Platform
+
+An interactive global radio experience featuring **3D Earth visualization** and **live radio streaming**.
+
+`React` `TypeScript` `Three.js` `Node.js` `Capacitor`
+
+<br/>
+
+<a href="https://wwafm.netlify.app">
+  <img src="https://img.shields.io/badge/🚀_Launch_WorldWave-2563EB?style=for-the-badge" alt="Live Demo" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/zroussama/Worldwave-">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+</a>
+
+<br/><br/>
+
+<a href="https://wwafm.netlify.app">
+  <img width="80%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" alt="WorldWave Preview" />
+</a>
+
+</div>
 
 ### ⚽ FootX — Football Intelligence
 
