@@ -206,16 +206,24 @@ and agentic AI to solve real-world problems.
 
 ### 🌍 WorldWave — Global Radio Platform
 
-An interactive global radio experience featuring
-3D Earth visualization and live radio streaming.
+An interactive global radio experience featuring **3D Earth visualization** and **live radio streaming**.
 
 `React` `TypeScript` `Three.js` `Node.js` `Capacitor`
 
-[Live Demo](https://wwafm.netlify.app) |
-[Source Code](https://github.com/zroussama/Worldwave-)
+<p align="left">
+  <a href="https://wwafm.netlify.app">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Launch_App-2563EB?style=for-the-badge" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/zroussama/Worldwave-">
+    <img src="https://img.shields.io/badge/💻_Source_Code-View_Repo-181717?style=for-the-badge&logo=github" alt="Source Code" />
+  </a>
+</p>
 
-<img width="75%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072"/>
-
+<div align="center">
+  <a href="https://wwafm.netlify.app">
+    <img width="80%" src="https://github.com/user-attachments/assets/bda92042-83e3-42fa-8ea9-d4e67da09072" alt="WorldWave Preview" />
+  </a>
+</div>
 ---
 
 ### ⚽ FootX — Football Intelligence
