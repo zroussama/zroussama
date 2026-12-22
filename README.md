@@ -334,6 +334,8 @@ A multilingual (**FR / EN / AR**) clinical web platform for an oral and maxillof
     <img src="./assets/drsaber-preview.png" alt="Dr. Saber Gabsi — Oral Surgery & Implantology Preview" width="100%" />
   </a>
 </p>
+<img width="80%" src="https://github.com/user-attachments/assets/3e070c71-4e43-4d50-9a83-de92301ef3a3" />
+
 
 #### Key Highlights
 - **Multilingual UX (i18n):** Full support for French, English, and Arabic (including RTL layout compatibility) to serve local and international patients.
