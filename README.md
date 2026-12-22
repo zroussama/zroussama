@@ -39,7 +39,40 @@ I’m looking to collaborate on Open Source Projects and Participate in Hackatho
 ![SSIS](https://img.shields.io/badge/-SSIS-05122A?style=flat&logo=SSIS)&nbsp;
 ![SQL](https://img.shields.io/badge/-SQL-05122A?style=flat&logo=sql)&nbsp;
 ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
+### 🚀 Featured Projects
 
+- **WorldWave** — Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.  
+  [🔗 GitHub Repo](https://github.com/zroussama/Worldwave-) · [🌐 Live Preview](https://wwafm.netlify.app)
+  <details>
+  <summary>Highlights & Stack</summary>
+
+  - **Stack:** React 19, TypeScript, Three.js, D3.js, Tailwind CSS v4, Node.js/Express, Capacitor 7
+  - **Architecture:** Direct broadcaster audio offload (~90%+), SSRF-hardened relay fallback, 5-layer caching, JSON-LD/SEO metadata
+  </details>
+
+- **Dr. Saber Gabsi — Oral Surgery & Implantology** — Modern clinical website for an oral and maxillofacial surgeon in Tunisia, designed for precision, clarity, and patient trust (multilingual FR/EN/AR, booking flow, FAQ, and Google Reviews).  
+  [🌐 Live Preview](https://drsaber.net)
+
+- **OhZed-XP (Interactive Portfolio)** — Nostalgic Windows XP desktop emulator portfolio built with React, featuring functional apps and a retro desktop experience.  
+  [🌐 Live Preview](https://ohzed.netlify.app/)
+
+- **FootX** — Live football intelligence dashboard with match stats, tactical lineups, predictions, server-side caching, and quota protection across 12 competitions.  
+  [🔗 GitHub Repo](https://github.com/zroussama/FootX) · [🌐 Live Preview](https://f00tx.netlify.app)
+
+- **PDFX** — Deterministic, client-side PDF and document workspace ("PDFs. Without Limits.") for merging, splitting/unmerging, image-to-PDF conversion, and bundling with zero server uploads or AI overhead.  
+  [🔗 GitHub Repo](https://github.com/zroussama/PDFX) · [🌐 Live Preview](https://1pdfx.netlify.app)
+
+- **Ubank** — Modern banking and financial workspace focused on clean UX, account workflows, and structured transaction tooling.  
+  [🔗 GitHub Repo](https://github.com/zroussama/ubank)
+
+- **Smart City Dashboard** — Real-time analytics for urban planning.  
+  [🔗 GitHub Repo](https://github.com/zroussama/smart-city)
+
+- **CRM Automation Tool** — Streamlined client portfolio management.  
+  [🔗 GitHub Repo](https://github.com/zroussama/crm-automation)
+
+- **Climate Impact Model** — Data science project predicting agricultural outcomes.  
+  [🔗 GitHub Repo](https://github.com/zroussama/climate-model)
 ### 🚀 Featured Projects
 
 - [WorldWave](https://github.com/zroussama/Worldwave-) – Global live radio platform with interactive 3D Earth and D3 globes, HLS streaming, 5-layer caching, and a Capacitor Android app.
